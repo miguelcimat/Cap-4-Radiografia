@@ -1,0 +1,5 @@
+{
+  "name": "Radiografía de una Neurona",
+  "description": "Una herramienta interactiva para visualizar cómo una neurona artificial (Perceptrón) aprende fronteras lineales para compuertas lógicas (AND, OR, XOR), demostrando las limitaciones de los modelos lineales.",
+  "requestFramePermissions": []
+}
